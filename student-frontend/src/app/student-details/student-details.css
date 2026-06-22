@@ -1,0 +1,189 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.details-page{
+
+    min-height:100vh;
+
+    background:#f4f6f9;
+
+    padding:25px;
+}
+
+.page-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:20px;
+}
+
+.back-btn{
+
+    background:#1f2937;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 15px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+}
+
+.profile-card,
+.summary-card,
+.courses-card,
+.enroll-card{
+
+    background:white;
+
+    border-radius:10px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    box-shadow:
+    0 2px 8px rgba(0,0,0,.08);
+}
+
+.profile-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+}
+
+.avatar{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    font-weight:bold;
+}
+
+.profile-info h2{
+
+    margin-bottom:8px;
+}
+
+.status{
+
+    display:inline-block;
+
+    margin-top:8px;
+
+    background:#dcfce7;
+
+    color:#15803d;
+
+    padding:4px 10px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+    font-weight:600;
+}
+
+.summary-row{
+
+    margin-top:15px;
+
+    display:flex;
+
+    justify-content:space-between;
+}
+
+.course-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:12px;
+
+    border-bottom:
+    1px solid #e5e7eb;
+}
+
+.remove-btn{
+
+    background:#dc2626;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+}
+
+.empty-state{
+
+    color:#6b7280;
+}
+
+.enroll-card select{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:12px;
+
+    margin-bottom:12px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:6px;
+}
+
+.enroll-btn{
+
+    width:100%;
+
+    background:#16a34a;
+
+    color:white;
+
+    border:none;
+
+    padding:12px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+}

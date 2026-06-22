@@ -1,0 +1,63 @@
+<div class="login-page">
+
+    <div class="login-container">
+
+        <div class="branding-section">
+
+            <h1>Student Management System</h1>
+
+            <p>
+                Academic Administration Portal
+            </p>
+
+            <div class="features">
+
+                <div class="feature">
+                    Student Records
+                </div>
+
+                <div class="feature">
+                    Course Management
+                </div>
+
+                <div class="feature">
+                    Enrollment Tracking
+                </div>
+
+                <div class="feature">
+                    Secure Access
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="login-card">
+
+            <h2>Login</h2>
+
+            <p>
+                Enter your credentials
+            </p>
+
+            <input
+                [(ngModel)]="username"
+                placeholder="Username">
+
+            <input
+                [(ngModel)]="password"
+                type="password"
+                placeholder="Password">
+
+            <button
+                (click)="login()">
+
+                Sign In
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,97 @@
+<div class="courses-page">
+
+    <div class="top-bar">
+
+        <h1>Course Management</h1>
+
+        <div class="nav-buttons">
+
+            <button routerLink="/dashboard">
+                Dashboard
+            </button>
+
+            <button class="active-btn">
+                Courses
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="summary-row">
+
+        <div class="summary-card">
+
+            <h4>Total Courses</h4>
+
+            <h2>{{ courses.length }}</h2>
+
+        </div>
+
+    </div>
+
+    <div class="add-course-card">
+
+        <h2>Add New Course</h2>
+
+        <input
+            [(ngModel)]="newCourseName"
+            placeholder="Enter course name">
+
+        <button
+            class="add-btn"
+            (click)="addCourse()">
+
+            Add Course
+
+        </button>
+
+    </div>
+
+    <div class="course-table-card">
+
+        <h2>Course List</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Course Name</th>
+
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr *ngFor="let course of courses">
+
+                    <td>{{ course.id }}</td>
+
+                    <td>{{ course.name }}</td>
+
+                    <td>
+
+                        <span class="active-status">
+
+                            Active
+
+                        </span>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>

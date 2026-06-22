@@ -1,0 +1,301 @@
+# Student Management System
+
+## Overview
+
+The Student Management System is a full-stack web application developed using Angular and Spring Boot. The application enables administrators to manage student records, manage courses, and enroll students into courses through a secure JWT-authenticated system.
+
+This project demonstrates modern enterprise application development practices including REST APIs, JWT Authentication, Role-Based Access Control, PostgreSQL database integration, and Angular frontend development.
+
+---
+
+## Features
+
+### Authentication & Security
+
+* JWT Authentication
+* Spring Security Integration
+* Role-Based Access Control (Admin/User)
+* Protected REST Endpoints
+* Secure Login System
+
+### Student Management
+
+* View All Students
+* Add New Students
+* Update Existing Students
+* Delete Students
+* Search Students
+* View Student Details
+
+### Course Management
+
+* View All Courses
+* Add New Courses
+* Course Management Dashboard
+
+### Student-Course Enrollment
+
+* Enroll Students into Courses
+* View Enrolled Courses
+* Many-to-Many Relationship Management
+
+### API Documentation
+
+* Swagger/OpenAPI Integration
+* Interactive API Testing Interface
+
+---
+
+## Technology Stack
+
+### Frontend
+
+* Angular
+* TypeScript
+* HTML5
+* CSS3
+* Angular Router
+* HttpClient
+
+### Backend
+
+* Spring Boot
+* Spring Security
+* Spring Data JPA
+* Hibernate
+* JWT Authentication
+
+### Database
+
+* PostgreSQL
+
+### Documentation
+
+* Swagger/OpenAPI
+
+---
+
+## System Architecture
+
+Frontend (Angular)
+
+↓
+
+REST API Communication
+
+↓
+
+Spring Boot Backend
+
+↓
+
+Spring Security + JWT
+
+↓
+
+PostgreSQL Database
+
+---
+
+## Database Design
+
+### Student Entity
+
+| Field | Type    |
+| ----- | ------- |
+| id    | Integer |
+| name  | String  |
+
+### Course Entity
+
+| Field | Type    |
+| ----- | ------- |
+| id    | Integer |
+| name  | String  |
+
+### Relationship
+
+Student ↔ Course
+
+Many-to-Many Relationship
+
+A student can enroll in multiple courses.
+
+A course can contain multiple students.
+
+---
+
+### 9. Swagger Documentation
+
+Description:
+Interactive API documentation and testing.
+
+Screenshot:
+
+`docs/swagger-ui.png`
+
+---
+
+### 10. PostgreSQL Database
+
+Description:
+Database tables and relationships.
+
+Screenshot:
+
+`docs/postgresql-database.png`
+
+---
+
+## API Endpoints
+
+### Authentication
+
+POST /auth/login
+
+### Students
+
+GET /students
+
+POST /students
+
+PUT /students/{id}
+
+DELETE /students/{id}
+
+GET /students/{id}
+
+### Courses
+
+GET /courses
+
+POST /courses
+
+### Enrollment
+
+POST /students/{studentId}/courses/{courseId}
+
+---
+
+## Installation Guide
+
+### Backend Setup
+
+#### Clone Repository
+
+git clone <repository-url>
+
+cd student-backend
+
+#### Configure Database
+
+Create PostgreSQL database:
+
+studentdb
+
+Update application.properties:
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/studentdb
+
+spring.datasource.username=your_username
+
+spring.datasource.password=your_password
+
+#### Run Backend
+
+mvn spring-boot:run
+
+Backend URL:
+
+http://localhost:8080
+
+---
+
+### Frontend Setup
+
+Navigate to frontend folder:
+
+cd student-frontend
+
+Install dependencies:
+
+npm install
+
+Run Angular Application:
+
+ng serve
+
+Frontend URL:
+
+http://localhost:4200
+
+---
+
+## Testing
+
+### Login
+
+Use configured credentials to authenticate.
+
+### Student Management
+
+* Create Student
+* Edit Student
+* Delete Student
+* Search Student
+
+### Course Management
+
+* Create Course
+* View Courses
+
+### Enrollment
+
+* Open Student Details
+* Select Course
+* Click Enroll
+
+---
+
+## Learning Outcomes
+
+Through this project, the following concepts were implemented:
+
+* Angular Components
+* Angular Routing
+* REST API Integration
+* Spring Boot Development
+* JWT Authentication
+* Spring Security
+* PostgreSQL Database Design
+* Hibernate ORM
+* JPA Relationships
+* Swagger Documentation
+* CRUD Operations
+* Full-Stack Application Development
+
+---
+
+## Future Enhancements
+
+* Student Status Management
+* Student Email Management
+* Course Removal
+* Dashboard Analytics
+* Activity Logs
+* Pagination
+* PDF Report Generation
+* Profile Images
+* Advanced Role Management
+
+---
+
+## Author
+
+Safiya Arif
+
+Bachelor of Computer Applications (BCA)
+
+Full Stack Development Project
+
+Angular + Spring Boot + PostgreSQL + JWT Authentication

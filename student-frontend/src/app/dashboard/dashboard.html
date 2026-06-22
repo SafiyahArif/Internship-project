@@ -1,0 +1,205 @@
+<app-toast
+  [visible]="toastVisible"
+  [message]="toastMessage">
+</app-toast>
+
+<div class="dashboard-page">
+
+  <header class="top-header">
+
+    <div>
+
+      <h1>Student Management System</h1>
+
+      <p>Administration Dashboard</p>
+
+    </div>
+
+    <div class="header-buttons">
+
+      <button routerLink="/dashboard">
+        Dashboard
+      </button>
+
+      <button routerLink="/courses">
+        Courses
+      </button>
+
+      <button
+        class="logout-btn"
+        (click)="logout()">
+
+        Logout
+
+      </button>
+
+    </div>
+
+  </header>
+
+  <section class="stats-grid">
+
+    <div class="stat-card">
+
+      <h4>Total Students</h4>
+
+      <h2>{{ students.length }}</h2>
+
+    </div>
+
+    <div class="stat-card">
+
+      <h4>Search Results</h4>
+
+      <h2>{{ filteredStudents.length }}</h2>
+
+    </div>
+
+    <div class="stat-card">
+
+      <h4>Status</h4>
+
+      <h2>Active</h2>
+
+    </div>
+
+  </section>
+
+  <section class="operations">
+
+    <div class="operation-card">
+
+      <h3>Add Student</h3>
+
+      <input
+        [(ngModel)]="newStudentName"
+        placeholder="Enter Student Name">
+
+      <button
+        class="add-btn"
+        (click)="addStudent()">
+
+        Add Student
+
+      </button>
+
+    </div>
+
+    <div class="operation-card">
+
+      <h3>Edit Student</h3>
+
+      <input
+        [(ngModel)]="editStudentName"
+        placeholder="Update Student Name">
+
+      <button
+        class="edit-btn"
+        (click)="updateStudent()">
+
+        Update Student
+
+      </button>
+
+    </div>
+
+  </section>
+
+  <section class="search-section">
+
+    <input
+      [(ngModel)]="searchText"
+      placeholder="Search Student">
+
+  </section>
+
+  <section class="student-table-card">
+
+    <h2>Student Records</h2>
+
+    <table>
+
+      <thead>
+
+        <tr>
+
+          <th>ID</th>
+          <th>Name</th>
+          <th>Status</th>
+          <th>Actions</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let student of filteredStudents">
+
+          <td>
+            {{ student.id }}
+          </td>
+
+          <td>
+            {{ student.name }}
+          </td>
+
+          <td>
+
+            <span class="status">
+
+              Active
+
+            </span>
+
+          </td>
+
+          <td>
+
+            <button
+              class="view-btn"
+              (click)="viewStudent(student.id)">
+
+              View
+
+            </button>
+
+            <button
+              class="edit-small-btn"
+              (click)="startEdit(student)">
+
+              Edit
+
+            </button>
+
+            <button
+              class="delete-btn"
+              (click)="deleteStudent(student.id)">
+
+              Delete
+
+            </button>
+
+          </td>
+
+        </tr>
+
+        <tr *ngIf="filteredStudents.length === 0">
+
+          <td
+            colspan="4"
+            style="text-align:center;padding:25px;">
+
+            No Students Found
+
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </section>
+
+</div>

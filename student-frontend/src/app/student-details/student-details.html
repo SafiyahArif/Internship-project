@@ -1,0 +1,150 @@
+<div class="details-page">
+
+    <div class="page-header">
+
+        <button
+            class="back-btn"
+            (click)="back()">
+
+            ← Dashboard
+
+        </button>
+
+        <h1>Student Profile</h1>
+
+    </div>
+
+    <div
+        class="profile-card"
+        *ngIf="student">
+
+        <div class="avatar">
+
+            {{ student.name.charAt(0) }}
+
+        </div>
+
+        <div class="profile-info">
+
+            <h2>
+                {{ student.name }}
+            </h2>
+
+            <p>
+                Student ID:
+                {{ student.id }}
+            </p>
+
+            <span class="status">
+
+                Active
+
+            </span>
+
+        </div>
+
+    </div>
+
+    <div
+        class="summary-card"
+        *ngIf="student">
+
+        <h3>Academic Summary</h3>
+
+        <div class="summary-row">
+
+            <span>
+                Courses Enrolled
+            </span>
+
+            <strong>
+
+                {{ student.courses?.length || 0 }}
+
+            </strong>
+
+        </div>
+
+    </div>
+
+    <div
+        class="courses-card"
+        *ngIf="student">
+
+        <h3>
+            Enrolled Courses
+        </h3>
+
+        <div
+            *ngIf="student.courses?.length">
+
+            <div
+                class="course-row"
+                *ngFor="let course of student.courses">
+
+                <span>
+
+                    {{ course.name }}
+
+                </span>
+
+                <button
+                    class="remove-btn"
+                    (click)="removeCourse(course.id)">
+
+                    Remove
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div
+            class="empty-state"
+            *ngIf="student.courses?.length === 0">
+
+            No Courses Assigned
+
+        </div>
+
+    </div>
+
+    <div
+        class="enroll-card"
+        *ngIf="student">
+
+        <h3>
+            Enroll New Course
+        </h3>
+
+        <select
+            [(ngModel)]="selectedCourseId">
+
+            <option [value]="0">
+
+                Select Course
+
+            </option>
+
+            <option
+                *ngFor="let course of courses"
+                [value]="course.id">
+
+                {{ course.name }}
+
+            </option>
+
+        </select>
+
+        <button
+            class="enroll-btn"
+            (click)="enrollCourse()">
+
+            Enroll Course
+
+        </button>
+
+    </div>
+
+</div>
